@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Welcome to my website</h1>
+  <p>This is a simple page hosted on GitHub Pages.</p>
+  <button id="btn">Click me</button>
+  <p id="msg"></p>
+  <script src="script.js"></script>
+</body>
+</html>body {
+  font-family: Arial, sans-serif;
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 0 20px;
+  background: #f7f7f7;
+}
+h1 { color: #222; }
+button {
+  padding: 10px 18px;document.getElementById("btn").addEventListener("click", () => {
+  document.getElementById("msg").textContent = "You clicked the button!";
+});
+  cursor: pointer;
+}
